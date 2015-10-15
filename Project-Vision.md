@@ -1,4 +1,4 @@
-MUST HAVE:
+**MUST HAVE:**
 As a user I must be able to:
 Create a new order
 View menu of items available for order
@@ -6,12 +6,16 @@ Add an item to the order being created
 Submit a complete order
 Read submitted orders created
 
-SHOULD HAVE:
+***
+
+**SHOULD HAVE:**
 As a user I should be able to:
 View Food and Drink items on separate Menus
 View a dynamic cost tally as I create my order
 
-COULD HAVE:
+***
+
+**COULD HAVE:**
 As a Customer User I could be able to:
 Only view the orders I have created and not those of others
 Edit the orders I have created once submitted
